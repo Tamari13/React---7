@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import Card from "./card";
+import { useState } from 'react';
+import Card from "./Card";
 import Userimg from '../assets/jimimg.png';
 import Workicon from '../assets/workicn.svg';
 import Playicon from '../assets/playicn.svg';
